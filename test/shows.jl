@@ -429,14 +429,14 @@
 
     # compact mode
     iostr = sprint(show, T)
-    @test iostr == "Quantile(selector: all, dist: Normal{Float64}(μ=0.0, σ=1.0))"
+    @test iostr == "Quantile(selector: all, dist: Normal(0.0, 1.0))"
 
     # full mode
     iostr = sprint(show, MIME("text/plain"), T)
     @test iostr == """
     Quantile transform
     ├─ selector: all
-    └─ dist: Normal{Float64}(μ=0.0, σ=1.0)"""
+    └─ dist: Normal(0.0, 1.0)"""
   end
 
   @testset "Functional" begin
