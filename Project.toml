@@ -1,6 +1,6 @@
 name = "TableTransforms"
 uuid = "0d432bfd-3ee1-4ac1-886a-39f05cc69a3e"
-version = "1.38.10"
+version = "1.38.11"
 authors = ["Júlio Hoffimann <julio.hoffimann@gmail.com> and contributors"]
 
 [deps]
@@ -35,7 +35,7 @@ Distributed = "1.10"
 Distributions = "0.25"
 InverseFunctions = "0.1"
 LinearAlgebra = "1.10"
-NearestNeighbors = "0.4"
+NearestNeighbors = "1.0"
 NelderMead = "0.4"
 PrettyTables = "3.0"
 Random = "1.10"
